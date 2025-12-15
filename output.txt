@@ -1,0 +1,13 @@
+
+============================================================
+SHAMIR'S SECRET SHARING - RESULT
+============================================================
+
+Input File: testcase2.json
+Total Points (n): 10
+Required Points (k): 7
+Polynomial Degree: 6
+
+SECRET (Constant term): -6290016743746469796
+
+============================================================
